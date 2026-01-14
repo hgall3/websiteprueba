@@ -1,0 +1,150 @@
+/* styles.css */
+
+/* --- General Styles --- */
+body {
+    font-family: 'Georgia', serif;
+    background-color: #FDF5E6; /* Cream */
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Helvetica', sans-serif;
+    color: #8B0000; /* Dark Red */
+}
+
+a {
+    color: #8B0000;
+    text-decoration: none;
+}
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* --- Hero Section --- */
+.hero {
+    background-image: url('images/hero-pizza.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 150px 0;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Dark overlay */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 3.5em;
+    color: #fff;
+    margin-bottom: 0.5em;
+}
+
+.hero p {
+    font-size: 1.3em;
+}
+
+.cta-primary, .cta-secondary {
+    display: inline-block;
+    padding: 12px 24px;
+    margin: 15px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.cta-primary {
+    background-color: #8B0000;
+    color: white;
+}
+
+.cta-secondary {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+/* --- About Section --- */
+.about-image {
+    max-width: 400px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* --- Menu Section --- */
+.menu-items {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.menu-item {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 320px;
+}
+
+.price {
+    font-weight: bold;
+    color: #556B2F; /* Olive Green */
+    font-size: 1.1em;
+}
+
+/* --- Why Us Section --- */
+#why-us ul {
+    list-style: none;
+    padding: 0;
+    display: inline-block;
+    text-align: left;
+}
+
+#why-us li {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+}
+
+.social-media a {
+    color: white;
+    margin: 0 15px;
+    font-size: 1.2em;
+}
+
+/* --- Media Queries --- */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.8em;
+    }
+
+    .menu-items {
+        flex-direction: column;
+        align-items: center;
+    }
+}
